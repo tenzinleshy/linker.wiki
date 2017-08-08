@@ -20,11 +20,11 @@
 На http://linker.illustrilla.ru/ CRON настроен на 1ю минуту 1го часа ежедневно. На почту приходят уведомления о результатах работы команды. (планировщик полностью настраивается на стороне хостинга).
 
 ## API для создания коротких URL
-Пример запроса:
+### Пример запроса:
 * `метод: POST`
 * `адрес: http://linker.illustrilla.ru/link/newpost`
 * `JSON: {"url":"http://site.com", "shortUrlId":"sdf54656"}`
 
-Ответ:
+### Ответ:
 * `OK: 'status' => 201, 'msg' => 'Link Created', 'short_link' => {http://shorlink}`
 * `ERROR: 'status' => 400, 'errorMsg' => 'Bad Request', 'errorReport' => {errors}`
